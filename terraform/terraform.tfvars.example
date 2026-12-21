@@ -1,0 +1,2 @@
+# Copy to terraform.tfvars and set your real public IPv4 (/32)
+admin_cidr = "203.0.113.10/32"

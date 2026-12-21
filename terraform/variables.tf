@@ -33,3 +33,14 @@ variable "private_subnet_cidr" {
   type        = string
   default     = "10.0.2.0/24"
 }
+
+variable "admin_cidr" {
+  description = "Your public IPv4 address in CIDR format (/32) allowed to SSH into Bastion"
+  type        = string
+}
+
+variable "ssh_public_key_path" {
+  description = "Local path to the SSH public key uploaded to AWS"
+  type        = string
+  default     = "~/.ssh/securefleet-ed25519.pub"
+}
