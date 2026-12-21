@@ -1,0 +1,11 @@
+# Terraform local plugins aur state files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Secrets aur local variable overrides
+*.tfvars
+!*.tfvars.example
+.env
+*.pem
